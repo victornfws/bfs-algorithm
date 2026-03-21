@@ -1,0 +1,15 @@
+{
+    "Monterrey": ["Saltillo", "Laredo", "Tampico"],
+    "Saltillo": ["Monterrey", "Torreon", "San Luis Potosi"],
+    "Laredo": ["Monterrey"],
+    "Tampico": ["Monterrey", "Ciudad Victoria", "San Luis Potosi"],
+    "Torreon": ["Saltillo", "Durango", "Zacatecas"],
+    "San Luis Potosi": ["Saltillo", "Tampico", "Zacatecas", "Queretaro"],
+    "Ciudad Victoria": ["Tampico"],
+    "Durango": ["Torreon", "Mazatlan"],
+    "Zacatecas": ["Torreon", "San Luis Potosi", "Guadalajara"],
+    "Queretaro": ["San Luis Potosi", "Ciudad de Mexico", "Guadalajara"],
+    "Mazatlan": ["Durango"],
+    "Guadalajara": ["Zacatecas", "Queretaro", "Ciudad de Mexico"],
+    "Ciudad de Mexico": ["Queretaro", "Guadalajara"]
+}

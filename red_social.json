@@ -1,9 +1,0 @@
-{
-    "Tu": ["Ana", "Beto"],
-    "Ana": ["Tu", "Carlos", "Diana"],
-    "Beto": ["Tu", "Elena"],
-    "Carlos": ["Ana"],
-    "Diana": ["Ana", "Facundo"],
-    "Elena": ["Beto"],
-    "Facundo": ["Diana"]
-}
