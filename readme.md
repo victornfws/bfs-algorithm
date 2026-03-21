@@ -11,8 +11,8 @@ estructura del grafo y encontrar la ruta mas corta entre dos nodos.
 
 ## Instalacion
 ```bash
-git clone <url-del-repositorio>
-cd <nombre-del-proyecto>
+git clone https://github.com/victornfws/bfs-algorithm
+cd bfs-algorithm
 pip install -r requirements.txt
 ```
 
@@ -24,6 +24,9 @@ streamlit run app.py
 1. Subir un archivo `.json` con la estructura del grafo
 2. Seleccionar el nodo de inicio y el nodo objetivo
 3. Presionar "Buscar ruta"
+
+Alternativa Web:
+[StreamLit App](https://bfs-algorithm-4hcujux4kroyr7ltzpbft5.streamlit.app/)
 
 ## Formato del archivo JSON
 ```json
